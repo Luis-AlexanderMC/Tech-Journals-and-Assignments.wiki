@@ -1,5 +1,7 @@
 Welcome to the Tech-Journals-v2 wiki!
 
-Luis-Alexander Cornejo
-Journal Entry 9/6/22
+Luis-Alexander Cornejo's Journal Entries for TECH 190
+
+Still learning to work this for now
+
 
