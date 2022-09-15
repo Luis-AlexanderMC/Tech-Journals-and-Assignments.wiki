@@ -6,4 +6,4 @@ What I'm planning to make is a Kart Racer game. It will be a basic 3D racing gam
 
 Why its a good idea:
 
-While games like Mario Kart feature items that can create chaos thorough a race, the uniqueness of the racers stats and abilities will be centered around strategic play and adapting to character unique racing strategies. I believe it is with this "fighter-like approach" to this racing game will make this a unique racing experience. 
+While games like Mario Kart feature items that can create chaos throughout a race, the uniqueness of the racers stats and abilities will be centered around strategic play and adapting to character unique racing strategies. I believe it is with this "fighter-like approach" to this racing game will make this a unique racing experience. 
