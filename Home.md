@@ -24,4 +24,7 @@ Reference: https://www.svg.com/956399/what-is-rollback-netcode-and-why-is-it-imp
 What I learned from using Unity for the first time:
 - Having used the Unity for the first time, I started experimenting with the project tutorials, which mainly included experimenting with the 2D platformer template, from which I was able to modify the characteristics of the objects within the game. This included the playable character, the collectable items, and the enemies.  
 
+
 Week 3:
+
+This week had taken the time to research the 
