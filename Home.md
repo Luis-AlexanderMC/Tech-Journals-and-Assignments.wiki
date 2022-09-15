@@ -27,4 +27,14 @@ What I learned from using Unity for the first time:
 
 Week 3:
 
-This week had taken the time to research the 
+- This week had taken the time to take another look at concept that I'm very familiar with, which is the prevalence of often predatory lottery systems in modern competitive multiplayer games.
+
+-This is a topic that I have written many researched papers on for my college classes, and I am fairly passionate about this topic because I have been personally affected by and vulnerable to the predatory monetization tactics in the videogames I play. The affect these games can have on the minds of children and young adults that make up the target audience of gaming companies, can set them up for a future with potential mental health and financial issues.  
+
+- Games that fall directly into this category that have seen a rise in popularity are mobile free-to-play "Gacha" games, whose gameplay is centered around using in-game currency for a low chance to get a desired good, benefit, or cosmetic. Getting a specific winnable object takes either an extreme amount of luck (with win rates less than 1% in some cases), or an excessive amount of in-game currency, which is conveniently obtainable through in-app purchases. Gacha games on those who are devoted fans and those with weak constitutions who will spend hundreds and even thousands of dollars over the lifespan of the game in order to keep up or at the very least get the object they want.
+
+- There are many studies that show that young players who spend a prolonged amount of time playing Gacha games are more likely to develop a game addiction, a spending addiction, or a gambling addiction compared to those who don't play these games. With the rise in popularity of games such as Mihoyo's "Genshin Impact" and Nintendo's "Fire Emblem Heroes" and "Mario Kart Tour", it is only certain that more people are going to get hooked into playing a rigged game.
+
+-However, a recent and surprising change made to one gacha has caught my attention that has caused me to rethink my point of view of some of these game companies. Within the past week, Nintendo had announced that for it will replace the gacha system within one of its most popular mobile games "Mario Kart Tour" in an update in early October. In place of the luck-based system will be a shop in which you can use in-game currency to directly obtain a specific character or item (without having to gamble your life savings). This small change and trend in improvement in this gacha game situation comes as a welcome surprise to those like me who wish to see these game's predatory mechanics limited. I am very interested in what comes of this change and am hopeful that other games will follow a similar example.
+
+- Reference https://www.gamesindustry.biz/nintendo-removing-mario-kart-tour-loot-boxes-in-october
