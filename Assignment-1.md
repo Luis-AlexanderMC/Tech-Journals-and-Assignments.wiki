@@ -8,4 +8,5 @@ What game are you going to build and why are you going to build it?
 
 Why its a good idea:
 
-- While games like Mario Kart feature items that can create chaos throughout a race, the uniqueness of the racers stats and abilities will be centered around strategic play and adapting to character unique racing strategies. I believe it is with this "fighter-like approach" to this racing game will make this a unique racing experience. The use of "Grass Clash" as a means of putting this game together is due to the inspiration this fan project has given me, and the incredible support I have received from its developers.
+- While games like Mario Kart feature items that can create chaos throughout a race, the uniqueness of the racers stats and abilities will be centered around strategic play and adapting to character unique racing strategies. I believe it is with this "fighter-like approach" to this racing game will make this a unique racing experience. 
+- The use of "Grass Clash" as a means of putting this game together comes from the inspiration this fan project has given me as a newcomer to game development, and the incredible support I have received from its developers.
