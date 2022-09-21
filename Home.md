@@ -38,3 +38,9 @@ Week 3:
 - However, a recent and surprising change made to one gacha has caught my attention that has caused me to rethink my point of view of some of these game companies. Within the past week, Nintendo had announced that for it will replace the gacha system within one of its most popular mobile games "Mario Kart Tour" in an update in early October. In place of the luck-based system will be a shop in which you can use in-game currency to directly obtain a specific character or item (without having to gamble your life savings). This small change and trend in improvement in this gacha game situation comes as a welcome surprise to those like me who wish to see these game's predatory mechanics limited. I am very interested in what comes of this change and am hopeful that other games will follow a similar example.
 
 - Reference https://www.gamesindustry.biz/nintendo-removing-mario-kart-tour-loot-boxes-in-october
+
+Week 4: 
+
+- Now that I know that I am going to build a 2D kart racing game as my final project, I have decided to look into the history of 2D kart racers in order to see what has worked in the past and what I can include in my own take of the genre.
+
+- The history of the modern kart racer begins with the first arcade racing game to have combat, _Crashing Race_ made in 1976 by Taito. This arcade game specifically centered around the combat concept which challenged 2 players to knock out as many other racers as they can. Years later, racing games would implement more and more combative concepts into their games (projectiles, obstacles, and boosts). Such games included _Super Cars_ (1990), _Turbo Kart Racer_ (1991), and _Micro Machines_ (1991).
