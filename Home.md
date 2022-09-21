@@ -44,3 +44,5 @@ Week 4:
 - Now that I know that I am going to build a 2D kart racing game as my final project, I have decided to look into the history of 2D kart racers in order to see what has worked in the past and what I can include in my own take of the genre.
 
 - The history of the modern kart racer begins with the first arcade racing game to have combat, _Crashing Race_ made in 1976 by Taito. This arcade game specifically centered around the combat concept which challenged 2 players to knock out as many other racers as they can. Years later, racing games would implement more and more combative concepts into their games (projectiles, obstacles, and boosts). Such games included _Super Cars_ (1990), _Turbo Kart Racer_ (1991), and _Micro Machines_ (1991).
+
+Source: https://arstechnica.com/gaming/2016/01/much-more-than-mario-kart-the-history-of-kart-racers/
