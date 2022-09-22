@@ -45,4 +45,6 @@ Week 4:
 
 - The history of the modern kart racer begins with the first arcade racing game to have combat, _Crashing Race_ made in 1976 by Taito. This arcade game specifically centered around the combat concept which challenged 2 players to knock out as many other racers as they can. Years later, racing games would implement more and more combative concepts into their games (projectiles, obstacles, and boosts). Such games included _Super Cars_ (1990), _Turbo Kart Racer_ (1991), and _Micro Machines_ (1991).
 
+- However during this time Nintendo, which would later define the kart racer, entered the mix with their game _F-Zero_ (1982) which featured new hardware feature called Mode 7 which allowed for a 3D-like perspective when racing. The success of _F-Zero_ lead to their next development, which was to take this concept and create a 2 player game. However, the SNES could not handle the futuristic vehicles from the _F-Zero_ game, so simpler go-karts were used instead. In the early prototype, the only item (in terms of combative racing) was an oil can other racers would slip on. It would be later in development when Nintendo would decide to put Mario behind the wheel in this game, and what followed was a definitive kart racing game, _Super Mario Kart_ (1992).
+
 Source: https://arstechnica.com/gaming/2016/01/much-more-than-mario-kart-the-history-of-kart-racers/
