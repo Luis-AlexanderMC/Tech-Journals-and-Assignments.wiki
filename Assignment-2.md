@@ -10,7 +10,7 @@ Isaac: The main character of Common Task 3. Intergalactic Warrior. All-Rounded t
 
 Marcus: Space Knight who worships the Sun. Rival of Isaac. Fast Fighter
 
-Brandon: Space King Chungus and Space Villain. Rival of DJ. 
+Brandon: King Chungus. Villain who wants world domination but has his plans foiled by the likes of DJ. 
 
 DJ: Rival of Brandon.
 
