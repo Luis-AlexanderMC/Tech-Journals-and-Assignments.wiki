@@ -6,13 +6,13 @@ All Overlying story around the story of Grass Clash centers around the student f
 
 https://youtu.be/WOgIrIVOTeM
 
-Isaac: 
+Isaac: The main character of Common Task 3. Intergalactic Warrior. All-Rounded type 
 
-Marcus:
+Marcus: Space Knight who worships the Sun. Rival of Isaac. Fast Fighter
 
-Brandon: 
+Brandon: Space King Chungus and Space Villain. Rival of DJ. 
 
-DJ:
+DJ: Rival of Brandon.
 
-Jaslly:
+Jaslly: President of the United States of America in this universe.
 
