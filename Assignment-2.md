@@ -12,7 +12,7 @@ Marcus: Space Knight who worships the Sun. Rival of Isaac. Fast Fighter
 
 Brandon: King Chungus. Villain who wants world domination but has his plans foiled by the likes of DJ. 
 
-DJ: Rival of Brandon.
+DJ: Rival of Brandon. Ruins Brandon's plans because its funny.
 
 Jaslly: President of the United States of America in this universe.
 
