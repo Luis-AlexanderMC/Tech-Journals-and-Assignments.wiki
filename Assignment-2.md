@@ -1,3 +1,18 @@
+Game Title:
+
+"GrassCrash" 
+A 2D Kart racer based off the "GrassClash" fighter series. 
+
+First release will be on PC in early December with full Mod Support, with plans to port to other systems in the future!
+This game is intended for children 10 and older and has an ESRB Rating of 10+. This is because the story and elements behind them will be difficult to understand without a decent reading or comprehension level as well as the Mild Cartoon Violence during gameplay.
+
+
+
+
+ 
+
+
+
 Game Story:
 
 Because this kart racing game is not story centric, I will instead reveal the profiles for the playable racers.
