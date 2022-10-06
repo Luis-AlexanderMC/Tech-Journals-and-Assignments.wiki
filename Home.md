@@ -52,3 +52,8 @@ Source: https://arstechnica.com/gaming/2016/01/much-more-than-mario-kart-the-his
 Week 5:
 
 Source: https://www.youtube.com/watch?v=r7J-wiJGK1w&list=PLytjVIyAOStpcOGg6HIHhnnOZAdxkAr1U
+
+Week 6:
+
+http://www.gameaipro.com/GameAIPro/GameAIPro_Chapter42_A_Rubber-Banding_System_for_Gameplay_and_Race_Management.pdf
+
