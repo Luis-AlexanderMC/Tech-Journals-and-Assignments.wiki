@@ -57,3 +57,5 @@ Week 6:
 
 http://www.gameaipro.com/GameAIPro/GameAIPro_Chapter42_A_Rubber-Banding_System_for_Gameplay_and_Race_Management.pdf
 
+https://codeincomplete.com/articles/javascript-racer-v1-straight/
+
