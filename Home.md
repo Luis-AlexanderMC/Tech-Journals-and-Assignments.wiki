@@ -59,3 +59,6 @@ http://www.gameaipro.com/GameAIPro/GameAIPro_Chapter42_A_Rubber-Banding_System_f
 
 https://codeincomplete.com/articles/javascript-racer-v1-straight/
 
+Week 7: 
+
+https://forum.unity.com/threads/hedgehog-arts-gpu-mode7-previously-hard-coded-mode7-effect.370509/
