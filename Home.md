@@ -62,3 +62,4 @@ https://codeincomplete.com/articles/javascript-racer-v1-straight/
 Week 7: 
 
 https://forum.unity.com/threads/hedgehog-arts-gpu-mode7-previously-hard-coded-mode7-effect.370509/
+https://www.youtube.com/watch?v=ybLZyY655iY&t=5s
