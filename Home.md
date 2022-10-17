@@ -123,11 +123,11 @@ Source: https://www.youtube.com/watch?v=r7J-wiJGK1w&list=PLytjVIyAOStpcOGg6HIHhn
 
 Week 6:
 
-http://www.gameaipro.com/GameAIPro/GameAIPro_Chapter42_A_Rubber-Banding_System_for_Gameplay_and_Race_Management.pdf
-
-https://codeincomplete.com/articles/javascript-racer-v1-straight/
+https://forum.unity.com/threads/hedgehog-arts-gpu-mode7-previously-hard-coded-mode7-effect.370509/
+https://www.youtube.com/watch?v=ybLZyY655iY&t=5s
 
 Week 7: 
 
-https://forum.unity.com/threads/hedgehog-arts-gpu-mode7-previously-hard-coded-mode7-effect.370509/
-https://www.youtube.com/watch?v=ybLZyY655iY&t=5s
+http://www.gameaipro.com/GameAIPro/GameAIPro_Chapter42_A_Rubber-Banding_System_for_Gameplay_and_Race_Management.pdf
+
+https://codeincomplete.com/articles/javascript-racer-v1-straight/
