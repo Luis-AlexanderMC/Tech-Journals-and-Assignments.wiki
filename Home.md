@@ -74,6 +74,51 @@ This week in Unity, I have tried to learn more about the genre of kart racing by
 
 Week 5:
 
+This week in development, I found a Youtube playlist that claimed to be able to build a 2-D racing game from scratch in Unity. As this is my goal for my final project, I decided to review the playlist so that I may follow it, and then make my own changes to it based on my plan, and turn it into my final product for the semester. Here's how it went:
+
+V1: This video was the starting video for the project, which started with the file creation and setting up the Unity UI for the most efficient use of tools. The Creator, "Charger Gamers" recommends an edited version of the 2 by 3 set up, which leaves just enough room for placing the kart models and creating a vertically long racetrack. He uses borrowed assets designed by a third party which he links in the description, but the link does not seem to work anymore and the assets unusable for now. The game he is creating seems to be from a birds-eye-view third person perspective, which I dislike, but follow anyway.
+
+V2: In this video, Charger Games teaches us how to create the racetrack for the first level of the game. He uses Inkscape to draw his own custom road tile complete with lane dividers. As an asset, he is able to keep the design of the road tile in "Assets" which he can then place on the scene along with the car.
+
+V3: In this video, Charger Games teaches us how to program the car to move along the previously created track. To do this he creates a new script in C# which looks a little something like this:
+
+public class trackMove: Monobehavior 
+{
+public float speed;
+Vector 2 offset;
+void start () {}
+void Update ()
+ {
+offset = new Vector2 (0, Time. Time * speed);
+GetComponent<Renderer> ().material.MainTextureOffset = offset;
+ }
+}
+
+This creates the illusion that the track moves under the car to simulate the car moving.
+
+V4: In this video, Charger Games teaches us how to program the car to move when a key is pressed. To do this he creates another script in C#. Here it what it looks like:
+
+public class carController: Monobehavior 
+{
+public float carSpeed;
+Vector 3 position;
+void start () 
+ {
+position = transform.position;
+ }
+void Update ()
+ {
+position.x += Input.GetAxis ("Horizontal") * carSpeed * Time.deltaTime;
+transform.position = position;
+ }
+}
+
+Adding this script as a component allows the user to move the car left and right with the arrow keys.
+
+There is a lot more videos within the playlist that go more in depth into the trappings of creating a 2-D Kart racer, but I believe this is sufficient for reporting purposes. While I respect the direction Charger Games is taking when designing his game, the design of the game I feel does not allow me much creative power in terms of track design, which is why I have decided to not use this tutorial for my final project. I intend to follow an approach akin to pseudo 3-D pixel graphics similar to Super Mario Kart, which will allow me to create a more detailed background and setting I'm comfortable with. This is not to say that the playlist was useless to me. I was able to follow it on unity and create some basic scripts the way he had done it. The learning experience with scripts helps me better understand how I will eventually program this game.
+
+The problems that hinder my progress this week are the lack of free and usable assets I am able to use in my game. I believe I will have to find a tutorial in the future that helps me learn how to make my own character sprites and pixel assets.  
+
 Source: https://www.youtube.com/watch?v=r7J-wiJGK1w&list=PLytjVIyAOStpcOGg6HIHhnnOZAdxkAr1U
 
 Week 6:
