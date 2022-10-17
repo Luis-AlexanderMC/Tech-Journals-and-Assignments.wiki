@@ -249,5 +249,81 @@ https://codeincomplete.com/articles/javascript-racer-v1-straight/
 
 Week 7: 
 
+- While researching how to easily translate Mode 7 pixel graphics into Unity Projects, I had come across a Unity forum with that intention in mind. The forum was started and lead heavily by a "Fuzzy Quills" which showcased a project made replicating Mode 7 graphics called "Hedgehog Arts GPU Mode7" (previously hard-coded Mode7 effect). 
+
+- What's more, they have shared the source code for the project over the thread and offers help for anyone who wants to implement their code into another project! This was the link: https://drive.google.com/file/d/0B2tqYgzg1_lWbnFDWFlaVjFMTGs/view?usp=sharing 
+
+- I definitely had to find out for myself if this was the real deal or not because if so, it would be a lifesaver for my own project. As it turns out it is a safe zip file with a readme explaining how to set up the project. I have not been able to do this by myself right now but I am looking forward to getting help from a Unity Tutor from MC and experiment how it works.
+
+- As for what I need to do specifically, I will paste it here from the readme file.
+
+For making your own, I'll have some special guidelines and recommendations
+to make sure you get the best experience with this pack :)
+
+Let's get started on basic setup:
+- first, unzip the pack to your project's assets folder.
+- Next, create a new camera, and set it up as follows:
+	- 80 degree FOV. Required to keep sprite "positions" consistent.
+		(I may be adding an automatic FOV calculation in future to 
+		make this step redundant)
+	- near plane: 0.3, far plane: 500
+	- Solid clear colour (the backdrop rendering is handled in the next step)
+
+NOTE: The following steps may be completely eliminated in the future by moving to a 
+full-screen blitting system. This will make it much easier to setup a scene, as hand-setting up a quad can be tedious.
+- Goto GameObject > 3D Object > Quad, and parent the new quad to the camera.
+	- Set the quad translation to (0, 0, 0.32)
+	- Make a new Material, and specify the Hedgehog Arts/Mode7_Bg shader, and assign it to the Quad
+	- On the camera itself, add a Mode7 component.
+	- On the mode7 component, assign the map texture you're going to use to the Map slot,
+	  and assign the quad to Mode7_Layer
+	- Set the FOV value to 2.4, and totalScale to 0.019
+
+Script is setup, rendering system setup... now for ease of editing, we're going to do the next steps:
+- goto GameObject > 3D Object > Plane, center the plane on Unity's origin, and set the X and Z scale to 51.2
+- Create a new material with the Hedghehog Arts/General_Bg shader, and assign your map texture to the texture slot
+- Assign the material to the plane. Now you have a visible track to use as a reference when making maps. :)
+  To play the game, disable the General_Bg object, and hit play to test. 
+	(it can be left on, but to avoid artifacts, its better to turn it off first)
+
+And there's basic setup done.
+To add a background, just repeat the process, but instead of setting map, go to the material itself and set map and backdrop explicity.
+There can be more than one Mode7 object on a camera. 
+Because the process of calculating sin and cos can be CPU heavy, refrain from 
+using insande amounts of layers in your scene... please. :D
+
+For a free-standing sprite...
+- Make two new Empty GameObjects, and assign a SpriteRenderer to one of them. Parent the sprite to the other empty
+- On the spriteRenderer, setup a material with the Hedgehog Arts/Mode7_Spr shader.
+- add the SpriteDraw script to the spriterenderer, and set spr to the spriterenderer on it.
+- Set Order In Layer to whichever works, it's mostly for exposing the order to scripting. 
+  Example: making it look like a car has fallen out of the world by sitting the sprite layer behind the Mode7 layer in a script.
+- You may have noticed the "Is Multi Sprite" boolean. This will be explained in the next section ;)
+
+Now, onto getting sprites working like Super Mario Kart/F-ZERO...
+
+This requires that a special sprite sheet with 16 images be made. 
+(technically, it can be lower or higher, but 16 is a good happy medium between texture size and number of frames)
+As an example, I'll be using a car. The example pre-render was made in blender using 
+360/16 as the angle difference between frames.
+
+Essentially, image 0 is the back view, image 9 is the front view. the images in between 
+"rotate" the car at various angles.
+
+To setup a UI/2D sprite for use with the "is multi sprite" parameter:
+- First, set your texture as a UI/Sprite, and set the mode to multiple.
+  I use 1024x64 but other sizes can be used, just make sure there is 16 images in a long row viewing the 
+  car/object from various angles.
+- In the sprite packer, select "slice"
+- Set slicing mode to "grid by cell size" and set the size to 64x64. Leave the other values as is.
+- Select "Slice" and now under your sprites main asset should be 16 sub-images. Click apply in the sprite editor and exit
+- Now, on your Mode7_Spr, tick Is Multi Sprite
+- Open the frames array, set the size to 16, and assign your frames to the array, making sure they're in order
+- You're done, now in the editor viewport you should see a sprite "rotating" as your rotate it or the editor view. :)
+
+Any questions? Just send me a PM on the Unity forum, or email me (neubot321@gmail.com)
+
+- I believe when I am able to work this, it would be a big step into the realization of my project. Shoutouts to them in advance for their help! (I will include his name in the final project)
+ 
 https://forum.unity.com/threads/hedgehog-arts-gpu-mode7-previously-hard-coded-mode7-effect.370509/
 https://www.youtube.com/watch?v=ybLZyY655iY&t=5s
