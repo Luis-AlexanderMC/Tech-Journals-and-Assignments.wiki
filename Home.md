@@ -123,11 +123,14 @@ Source: https://www.youtube.com/watch?v=r7J-wiJGK1w&list=PLytjVIyAOStpcOGg6HIHhn
 
 Week 6:
 
-https://forum.unity.com/threads/hedgehog-arts-gpu-mode7-previously-hard-coded-mode7-effect.370509/
-https://www.youtube.com/watch?v=ybLZyY655iY&t=5s
+- This week, 
+
+- Due to complications with my computer over the past week (random crashing when using Adobe and Unity programs), I have been unable to experiment with my Unity projects :( 
+- However, next week I should be able to work Unity again because I will use another computer to do it.
+
+https://codeincomplete.com/articles/javascript-racer-v1-straight/
 
 Week 7: 
 
-http://www.gameaipro.com/GameAIPro/GameAIPro_Chapter42_A_Rubber-Banding_System_for_Gameplay_and_Race_Management.pdf
-
-https://codeincomplete.com/articles/javascript-racer-v1-straight/
+https://forum.unity.com/threads/hedgehog-arts-gpu-mode7-previously-hard-coded-mode7-effect.370509/
+https://www.youtube.com/watch?v=ybLZyY655iY&t=5s
