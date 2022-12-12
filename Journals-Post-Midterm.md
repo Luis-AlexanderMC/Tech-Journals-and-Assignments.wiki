@@ -1,1 +1,1 @@
-Disclaimer: These journals are 
+Disclaimer: Due to multiple setbacks in developing a pseudo 2D racer, it is from this point that the Kart Project shifts from the former to another genre entirely. From here you, the reader, will see the steps from where I start over from scratch to the first release of the game in the form of steps and stages, problems I've had in each phase, and how I overcame said problems. 
