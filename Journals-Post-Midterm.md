@@ -8,3 +8,5 @@ Stage 1. Background and Character:
 - The next step was to lay the foundation of the game, which was the road for the cars to race on. Rather than use an asset that was premade which would have taken more time, I decided to create my own via Adobe Illustrator and export a simple illustration of a 2-lane concrete road to the game's files. This one image serves a starting point, but I would need a lot more road assets if I were to create an entire track. For now, the current scene will serve as a training room of sorts, serving as a straight road with no obstacles for the player to learn the basics of the game.   
 
 Stage 2. Movement:
+
+After creating the the important objects in the game, the next step was for me to code them into an environment that is playable in.
