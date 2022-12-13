@@ -1,1 +1,10 @@
 Disclaimer: Due to multiple setbacks in developing a pseudo 2D racer, it is from this point that the Kart Project shifts from the former to another genre entirely. From here you, the reader, will see the steps from where I start over from scratch to the first release of the game in the form of steps and stages, problems I've had in each phase, and how I overcame said problems. 
+
+Each Stage lasts roughly a week.
+
+Stage 1. Background and Character:
+
+- After starting the project over, I was left with a blank slate. If I wanted to create a racing game, it would have to be from a top-down view, not the pseudo-3D view. I managed to find 2D race car models that fit the description, so I would use these as assets to represent the playable character and the opponent racers.
+- The next step was to lay the foundation of the game, which was the road for the cars to race on. Rather than use an asset that was premade which would have taken more time, I decided to create my own via Adobe Illustrator and export a simple illustration of a 2-lane concrete road to the game's files. This one image serves a starting point, but I would need a lot more road assets if I were to create an entire track. For now, the current scene will serve as a training room of sorts, serving as a straight road with no obstacles for the player to learn the basics of the game.   
+
+Stage 2. Movement:
