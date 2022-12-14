@@ -9,4 +9,11 @@ Stage 1. Background and Character:
 
 Stage 2. Movement:
 
-After creating the the important objects in the game, the next step was for me to code them into an environment that is playable in.
+- After creating the the important objects in the game, the next step was for me to code them into an environment that is playable in. Given that the player needs to control the player needs to be able to control the car, I created a C# script named carControl, in which I created a public float variable named carSpeed and a Vector3 simply called position. in the start sequence, I gave position the value of the position the car was currently placed using transport.position. In the Update function, I update the x axis of the postion value by giving it the current value of the Horizontal axis based on a left or right input [Input.GetAxis ("Horizontal")], and multiply it by carSpeed and deltaTime. This value is then given to vairable position.
+This script allows the car to move left or right based on player input, and carSpeed allows me to change how fast the car can move in either direction.
+
+- Since at the moment, I only have one Png of a road, I decided to use it to create an scrolling screen, to give the player the illusion of consistent acceleration. To do this, I recycled the image and replaced it with a quad. I used the road image and turned it into a texture which I then applied to the new quad. I created a C# script called trackMove, in which I created a public float variable named speed, and and a Vector2 called offset. In the update function, variable offset is given the value of [new Vector2 (0, Time.time, speed)]. With offset having this new value, the renderer is called in the following line to scroll the texture vertically by the value of offset. 
+
+GetComponent <Renderer> ().material.MainTextureOffset = offset; 
+
+Next Phase:
