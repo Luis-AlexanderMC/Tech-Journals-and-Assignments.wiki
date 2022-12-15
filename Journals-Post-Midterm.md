@@ -13,7 +13,7 @@ Stage 2. Movement:
 This script allows the car to move left or right based on player input, and carSpeed allows me to change how fast the car can move in either direction.
 
 - Since at the moment, I only have one Png of a road, I decided to use it to create an scrolling screen, to give the player the illusion of consistent acceleration. To do this, I recycled the image and replaced it with a quad. I used the road image and turned it into a texture which I then applied to the new quad. I created a C# script called trackMove, in which I created a public float variable named speed, and and a Vector2 called offset. In the update function, variable offset is given the value of [new Vector2 (0, Time.time, speed)]. With offset having this new value, the renderer is called in the following line to scroll the texture vertically by the value of offset. 
-
-GetComponent <Renderer> ().material.MainTextureOffset = offset; 
+- GetComponent <Renderer> ().material.MainTextureOffset = offset; 
+- This code allows me to scroll the road texture to show vertical movement of objects on screen indefinitely without having to be limited by space, and also gives me control of the speed at which the texture scrolls with variable speed. 
 
 Next Phase:
