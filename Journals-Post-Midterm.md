@@ -16,4 +16,14 @@ This script allows the car to move left or right based on player input, and carS
 - GetComponent <Renderer> ().material.MainTextureOffset = offset; 
 - This code allows me to scroll the road texture to show vertical movement of objects on screen indefinitely without having to be limited by space, and also gives me control of the speed at which the texture scrolls with variable speed. 
 
-Next Phase:
+Stage 3: Restrictions and Enemies
+
+- While giving the player control of the car worked as intended, I needed to restrict how far the car can travel to avoid moving the car too far offscreen. This was done simply by editing the carControl script and adding new public variable maxPos to represent the furthest left or right the player can move. I found that the furthest the car can go without leaving the screen was 1.91 units on either side. Using this I used the following code in the Update function to limit the movement of the player up to those locations. 
+- Mathf.Clamp(position.x,-1.91f,1.91f)
+
+- After perfecting the playable character into the game, the next step was for me to add the enemy racers for the player to avoid and win against. I made a script called opponentVehicle and attached it to another car with a different color palette. What I wanted the enemy to do was travel alongside the player racer, but also move steadily down from the top of the screen, to show the player overtaking and winning over the enemy car. To do this I simply made a public float named speed, and used in the the Update fuction to translate the car downwards based on the value of speed over time:
+- transform.Translate (new Vector3 (0,1,0) * speed * Time.deltaTime)
+- Since speed is a public float, I am able to change the speed in which the car falls from the top of the screen depending on how I want it.
+
+Stage 4:
+   
