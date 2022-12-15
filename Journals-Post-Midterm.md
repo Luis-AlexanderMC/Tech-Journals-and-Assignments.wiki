@@ -61,4 +61,4 @@ Stage 6 (Final): UI
 - Another issue is that the code is not prepared to know when the player dies because the player is outside the jurisdiction of the script. If the script does not know when the player is dead, the score will keep increasing as if nothing happened, which is bad. Solving this requires me to make the gameEnd() script public, and to edit the script carControl, which can bring the connection needed to update the bool.
 - In carControl, I edit the OnCollisionEnter2D(Collision2D) function to call the function ui.gameEnd when the player makes contact with an enemy car. As covered before, gameEnd() updates the bool gameOver in the scoreUpdater script so that it equals "True" instead of "False" which ends the incrementation cycle. So when the player dies in the game, the score stops counting up, and the player is left with their final score until the reset or exit the game.
 
-   
+I believe at this point, "Trials of Burning Metal" is ready for release and submission. It has taken a lot of patience and diligence on my part, but in the end I am satisfied with how I managed to create this game.
