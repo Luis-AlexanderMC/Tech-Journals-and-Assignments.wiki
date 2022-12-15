@@ -25,5 +25,8 @@ Stage 3: Restrictions and Enemies
 - transform.Translate (new Vector3 (0,1,0) * speed * Time.deltaTime)
 - Since speed is a public float, I am able to change the speed in which the car falls from the top of the screen depending on how I want it.
 
-Stage 4:
+Stage 4: More Enemies and Interactions
+
+- One Enemy car is decidedly not enough to pose competition to the player, so naturally I wanted there to be many of them existing over time. The catch is that placing one by one and playing the scene does not affect the player too much, since they will disappear from screen view after the player passes them. The solution to this is to create an enemy spawner on the top of the screen that will continuously spit out enemy cars over the course of play time. This involved creating an emptyGameObject and attaching a script to it named enemySpawner. In this script, I create a public GameObject called cars to refer to the enemy cars it will be spawning, public float delayTime and float timer to refer to the amount of time in between car spawns, and maxPos to refer to the maximum position left, or right cars can be spawned so that they don't spawn offscreen. In the start function, the float timer is set to the value of delayTimer, marking the start of a countdown before spawning a car. 
+- In the Update function, the timer is incrementally subtracted by deltaTime like sand in an hourglass. When timer hits 0, an if statement is activated which Instantiates an enemy car in a random Vector3 position in between the maxPos variable, which is set to 1.91 units. Once the new enemy car is instantiated, the timer is reset from 0 back to the value of delayTime, ending the statement and restarting the car spawning process. 
    
